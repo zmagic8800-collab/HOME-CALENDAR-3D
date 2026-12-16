@@ -1,0 +1,14 @@
+<resources>
+    <style name="WidgetMainSans" parent="@android:style/TextAppearance.Material">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="WidgetMainSerif" parent="@android:style/TextAppearance.Material">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="WidgetMainMono" parent="@android:style/TextAppearance.Material">
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

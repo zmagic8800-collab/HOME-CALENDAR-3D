@@ -1,0 +1,42 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/widget_bg">
+    <TextView
+        android:id="@+id/widgetTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="HOME CALENDAR 3D"
+        android:textColor="#FFE27A"
+        android:textStyle="bold"
+        android:textSize="13sp"/>
+    <TextView
+        android:id="@+id/widgetDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MON • 14 DEC 2026"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:paddingTop="4dp"/>
+    <TextView
+        android:id="@+id/widgetMain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vivah Panchami"
+        android:textColor="#FFE27A"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:paddingTop="5dp"/>
+    <TextView
+        android:id="@+id/widgetSub"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Varanasi • Panchang"
+        android:textColor="#D6F4E9"
+        android:textSize="12sp"
+        android:paddingTop="3dp"/>
+</LinearLayout>
